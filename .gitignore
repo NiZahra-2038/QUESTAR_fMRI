@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.env*
+data/
+cache/
+outputs/
+checkpoints/
+*.nii
+*.nii.gz
+*.npz
+*.pt
+*.pth
