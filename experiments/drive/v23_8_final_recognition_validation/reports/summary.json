@@ -1,0 +1,14 @@
+{
+  "status": "FINAL_RECOGNITION_VALIDATION_COMPLETE",
+  "protocol_hash": "6191dcf612ff463545a9fc3fbe9ada113a1fb3610eb6414dcac95c8e7a888927",
+  "checkpoints_verified": 600,
+  "replay_records": 5742,
+  "max_replay_difference": 0.0,
+  "utility_rows": 465102,
+  "clean_rows": 22968,
+  "training_performed": false,
+  "reserved_values_opened": false,
+  "external_validation": false,
+  "freeze_sha256": "384fcbfc929b31d648358d486b3c352500e1398627d9d1fea499f62c66078ade",
+  "scope": "retrospective development cohort; conditional on observed films and fits; consensus target"
+}

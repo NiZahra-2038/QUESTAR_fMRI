@@ -1,0 +1,469 @@
+{
+  "model": "dynamic utility-only",
+  "outer_checkpoints": [
+    {
+      "fold": "p1_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f1_1930_020fe56304914c65b0000a741cb7cb59.pt",
+      "seed": 1930,
+      "sha256": "cadbcaedb8eaf3355de4a3d5607ddeff3967dc2044e73ba59f872011e9b27cbc"
+    },
+    {
+      "fold": "p1_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f1_1947_fa222fee269f4211b2752c23b6cafdf6.pt",
+      "seed": 1947,
+      "sha256": "58d8ba054eccd789d1fc096b41edc128bf02c9ecbf5583d99ab4096f19d253ff"
+    },
+    {
+      "fold": "p1_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f1_2903_aef20eebf84444818dfa41d3fdd50e6b.pt",
+      "seed": 2903,
+      "sha256": "fd4d3080ea5dc01827c745f4dbf15c1aa8855cb158206db88a198641e0ba67b9"
+    },
+    {
+      "fold": "p1_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f2_1930_4cf032c774fe4c509f7198fb16560fc7.pt",
+      "seed": 1930,
+      "sha256": "960b7307250e7f72d99e333fac9e0e27b09c7043d368af66646f287242da9b6d"
+    },
+    {
+      "fold": "p1_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f2_1947_a4fd3e74fe1e41ed806deb8138c06d31.pt",
+      "seed": 1947,
+      "sha256": "bb297762734b782249a2a0ed1a00e2c557b4efaa9bfc4a71b2540798713f2ad3"
+    },
+    {
+      "fold": "p1_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f2_2903_5a74f249ee804fc1a5e3e8214ca9247a.pt",
+      "seed": 2903,
+      "sha256": "cfc8eb6f023c22f7745a4c237e813cea3dc66216ed5753517276f28b4fc4f6cc"
+    },
+    {
+      "fold": "p1_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f3_1930_04d90adda36b4fc084665f4769c8c457.pt",
+      "seed": 1930,
+      "sha256": "a23a62e75c31d5a64f5459a1fcf857f2f8edea6b441d4c7c5e95e8448abd29a1"
+    },
+    {
+      "fold": "p1_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f3_1947_449e7bda7fc8430c89c2b2f6abc238ea.pt",
+      "seed": 1947,
+      "sha256": "7a98ff0354a866c460a76f2aa354ccf1cfc906fa9693e60d41007c0d15bb495d"
+    },
+    {
+      "fold": "p1_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f3_2903_e9a331b39c7d4c8eb7eafa397167b621.pt",
+      "seed": 2903,
+      "sha256": "5a5098b63805574a1636f9ad30d7db60dfd834b990bed4ab13794efc5611e8a7"
+    },
+    {
+      "fold": "p1_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f4_1930_4071a8a3c3bb413e92ba84c23d1ab717.pt",
+      "seed": 1930,
+      "sha256": "eb6dd3f105e53abb058a13209f8ade0c869ca5989719a4f47173d98273a05d95"
+    },
+    {
+      "fold": "p1_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f4_1947_84598fad92d24d8aad7f704af3f15cb4.pt",
+      "seed": 1947,
+      "sha256": "b3e3df369df1652543cd15f7d329e5c58d09ef02aec4ca4efc890e4bd91c6917"
+    },
+    {
+      "fold": "p1_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p1_f4_2903_84d00bc2f3fc457ab26e69d930d6f509.pt",
+      "seed": 2903,
+      "sha256": "793c3e81a92ca94b9ef4a670a863b434cfeb77ba95a4d13aa23f454e1bcb5d42"
+    },
+    {
+      "fold": "p2_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f1_1930_c9bc4c5848e94fbe9118e3a30a063615.pt",
+      "seed": 1930,
+      "sha256": "64da3071a8394e1c6b6507675d96a5a563d828f185cb19aeb9203aceb5e0f7a9"
+    },
+    {
+      "fold": "p2_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f1_1947_95f267f9a74f4ada9c52ec6118889106.pt",
+      "seed": 1947,
+      "sha256": "36df3fc602beace398a86279593092856aa014a64494851cd198176103297e04"
+    },
+    {
+      "fold": "p2_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f1_2903_2e770c1a85ef4c68bd44e40a131c4445.pt",
+      "seed": 2903,
+      "sha256": "3dd7cb701f3697317d5484126e6d8bf7c52f62f4fc684c6be009766f084f9798"
+    },
+    {
+      "fold": "p2_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f2_1930_2b2851ae0ebb4ca5abc6af6fe7fab7a0.pt",
+      "seed": 1930,
+      "sha256": "73446d55e4575d6a2b8668078c797254318b97200ebfcc7994fb6878debe92e0"
+    },
+    {
+      "fold": "p2_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f2_1947_03ca1c9fab3f46feb954c98fd145c26d.pt",
+      "seed": 1947,
+      "sha256": "ea2a3a4d95da182f8297e1dadde798751653a294dbf1c0d3828a05aa737245a2"
+    },
+    {
+      "fold": "p2_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f2_2903_d98ce8e6d9be44ecb02cf5792d9f55c4.pt",
+      "seed": 2903,
+      "sha256": "69a9c63e79e17ad8815de876d722697f41741e056ed1feb0cbe17e78b1ea9687"
+    },
+    {
+      "fold": "p2_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f3_1930_fd48b8d049ef4a4381a01cca43d12293.pt",
+      "seed": 1930,
+      "sha256": "cd1bb8457c6b5c37bb125a0c8a3b14f323075a008eeb7c6d16ae3d74e80c8f72"
+    },
+    {
+      "fold": "p2_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f3_1947_facc328edecd4779a77a5bd45fdbf1b8.pt",
+      "seed": 1947,
+      "sha256": "c29ff1e6abdf1ee1652d940d7bffd99a0aea4284d9c6550aa2699ed60d6ef5b6"
+    },
+    {
+      "fold": "p2_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f3_2903_be905683766b44bea0ca9fb1ba34b982.pt",
+      "seed": 2903,
+      "sha256": "452531348853ca70150aa6143459532f9484dad49e90c5957a225313cb4661ab"
+    },
+    {
+      "fold": "p2_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f4_1930_eb3acb0c7c594edd8dcf14a834d65f54.pt",
+      "seed": 1930,
+      "sha256": "1e994ce3177db42e09a05870040cdf48be9894c51c4c147879ccbfa6ba23ecf1"
+    },
+    {
+      "fold": "p2_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f4_1947_493b900924d1422696969d33d70a7aa8.pt",
+      "seed": 1947,
+      "sha256": "d9ff2c5dddb54e6e08034626dc2d93db76a1be1fac90051bf7eddbbbdfe783df"
+    },
+    {
+      "fold": "p2_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p2_f4_2903_a4cfa75a5c76461683d9dd6dbb085c9c.pt",
+      "seed": 2903,
+      "sha256": "966df605ab94921a98bf9aee69aae3318f6509fac8ecd43d052de93d45a7d8fd"
+    },
+    {
+      "fold": "p3_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f1_1930_fd9d17b281bf439db3857e15f8501725.pt",
+      "seed": 1930,
+      "sha256": "60f992b73b85a2fa4cbafd7c571ed1b17d0c00fbb54cbc4f20e1863010cf63b4"
+    },
+    {
+      "fold": "p3_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f1_1947_117595ed3db443949b1a02f3a0c556d7.pt",
+      "seed": 1947,
+      "sha256": "3dbb9d50625b46b567304de7083cd57d3173b2e01f96e98b973898c64c2d72d4"
+    },
+    {
+      "fold": "p3_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f1_2903_92a5673f2d754678b8f31cef2ed7ac3d.pt",
+      "seed": 2903,
+      "sha256": "cbd56a7126b2ca090eab50b0f3e283d5540b9714a12256ad52568a984e3ec9b8"
+    },
+    {
+      "fold": "p3_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f2_1930_d0eab67dca8d4882b1e031704a7307c9.pt",
+      "seed": 1930,
+      "sha256": "b6902a721a66543f971e4a3331bbf978bc30d5118e9342081f46a4560991656e"
+    },
+    {
+      "fold": "p3_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f2_1947_b13dda5fd60846eea6148b4568d46d67.pt",
+      "seed": 1947,
+      "sha256": "007643bb8795ee748d0cd260c5ac0f992832f00e5657910bd36b06da9a03e1ab"
+    },
+    {
+      "fold": "p3_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f2_2903_70dc0cc140f142d28fe3c006b677bf47.pt",
+      "seed": 2903,
+      "sha256": "58fbcce583cc059aa01a0ecd5c760d561e6e04d6d612dbd6c7022fa7ecc49de2"
+    },
+    {
+      "fold": "p3_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f3_1930_bc18ef80c36148188d3f055221f5bb8a.pt",
+      "seed": 1930,
+      "sha256": "67cc2d9b185e36e233426b92ecb5b2c3da4fdb1f9af9ac1b9b1fc50d179d0015"
+    },
+    {
+      "fold": "p3_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f3_1947_a239cd96024642d29bb6177577a1ec49.pt",
+      "seed": 1947,
+      "sha256": "5bb686b5892d8975cbb15f0c535ae4aadd5b6acb0b41fed199979f237bb4ca76"
+    },
+    {
+      "fold": "p3_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f3_2903_c544881a98864408937efa97f5b9e08a.pt",
+      "seed": 2903,
+      "sha256": "d6b5c423dfcb13a85d9da4a1b70cf7d25d5ad061844ef366cf35612cde954c95"
+    },
+    {
+      "fold": "p3_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f4_1930_304f2decc368491588fca76acfea98c2.pt",
+      "seed": 1930,
+      "sha256": "40f4e44883c2ac2e8aa7bd117f6957b4cfda4fe942c283e85e82a6ba5e2978f7"
+    },
+    {
+      "fold": "p3_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f4_1947_f61e82876912495294b4f2a37858b539.pt",
+      "seed": 1947,
+      "sha256": "c70441565335a72d6311b391e96049828c29de09d1ed110e7a97634934f90e6e"
+    },
+    {
+      "fold": "p3_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p3_f4_2903_6069f58767c2488ca8d224f7e29f580f.pt",
+      "seed": 2903,
+      "sha256": "15992826e1d04400a4067e26ea4c0b85bbcab6b04bb91a08c510b2ff2f1cbd5d"
+    },
+    {
+      "fold": "p4_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f1_1930_aa43a1c8539249c0b8ef54186790815b.pt",
+      "seed": 1930,
+      "sha256": "ac7a87a7cd4c6acbae26cd5ad466ecf5cbf2a6c25fce99ae607c2a53baf50be8"
+    },
+    {
+      "fold": "p4_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f1_1947_fa7765e591b04b8085f7d1e069788911.pt",
+      "seed": 1947,
+      "sha256": "6e18b5fc63dfaee9e038f651732b8b8d59b8109bd4a258ecf749f0fdc0e2cba3"
+    },
+    {
+      "fold": "p4_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f1_2903_8005c1a039ef4a359f584c38eea203ee.pt",
+      "seed": 2903,
+      "sha256": "dd05448cc4d78bc3943706338412087f4b63c9922d44c7f7b53cdfc218bf93a5"
+    },
+    {
+      "fold": "p4_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f2_1930_1a634379e67d4d3e885665cce5f82d25.pt",
+      "seed": 1930,
+      "sha256": "6bd6e111cdbbf0574bafb2ac0f8bc05f26d87d3e57abaee47ec0cf49355520b1"
+    },
+    {
+      "fold": "p4_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f2_1947_597a7711f2cc44ad8deb14fe0f2224d0.pt",
+      "seed": 1947,
+      "sha256": "d56806be6a24a4c62d292ed4ee77e05b5e73e540f99a8162be960ceb85e23e3b"
+    },
+    {
+      "fold": "p4_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f2_2903_39eaff6eebfc4f20a483acc1f5ad3843.pt",
+      "seed": 2903,
+      "sha256": "6c5240e5e484bfce552b0b326d004a5b8eb2761f6d4e4841525d530e021bfb1e"
+    },
+    {
+      "fold": "p4_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f3_1930_998c577ee04941fba0ca1ff117715cc3.pt",
+      "seed": 1930,
+      "sha256": "0029de284f3f7520383f76f60f54168f82ae45b1bc8433d7cf2c1c5b269189ca"
+    },
+    {
+      "fold": "p4_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f3_1947_dde28c7ef3b648be9ab351050a90e50e.pt",
+      "seed": 1947,
+      "sha256": "00112d0936807069534f9d763b6642e1f08603865d980f9cee31d9ee394b7464"
+    },
+    {
+      "fold": "p4_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f3_2903_a51c281c50664aaf9ba65dc630dfa966.pt",
+      "seed": 2903,
+      "sha256": "bc06df0e1de9635ed5facf674c420a564429257b1e4902e87ccb6be9022cc5d9"
+    },
+    {
+      "fold": "p4_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f4_1930_2ff3f5e2971b45168467197ecdf51ee0.pt",
+      "seed": 1930,
+      "sha256": "38cbad6d3a25dc26b75602794deac6f3fa7c620990580ff168767b33a3fba956"
+    },
+    {
+      "fold": "p4_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f4_1947_b1b8997111fc42bc9be8053f424f79b7.pt",
+      "seed": 1947,
+      "sha256": "43c44852e06e61f1dc269cf09f8ceb1bff7e8abb97aef8258555ab1f5caf5cb7"
+    },
+    {
+      "fold": "p4_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p4_f4_2903_8df3c11be1c44c6f9f4cf866f370e268.pt",
+      "seed": 2903,
+      "sha256": "8cc0e9706f27aa9393553b2f5ada90e0af76b477bf8aadf7adc2519aecd9ce7e"
+    },
+    {
+      "fold": "p5_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f1_1930_87a7bb0a135c4afa8805f5bc0fdfd693.pt",
+      "seed": 1930,
+      "sha256": "5cb92dd63231d3e36629ee72f9da27aaf12d505f78a66f31b7875cdedbd904e0"
+    },
+    {
+      "fold": "p5_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f1_1947_5e565872b6994212bcdf50a73754499a.pt",
+      "seed": 1947,
+      "sha256": "66c1c08173eed53eac85fceb3334d0dcdd83d3f73101912db60550b4531aba7d"
+    },
+    {
+      "fold": "p5_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f1_2903_ef231e7d4813487f9c976414552c5426.pt",
+      "seed": 2903,
+      "sha256": "aed7872a2f0774832cd5cf131eec94252f13122acc8276c49ad3a08be26f27a5"
+    },
+    {
+      "fold": "p5_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f2_1930_eb138e166b2d418686136f0312772e85.pt",
+      "seed": 1930,
+      "sha256": "c3a37aee759a2ac1d515d4239b0b049e5899d988fbdd5adae0885e37191f396a"
+    },
+    {
+      "fold": "p5_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f2_1947_cc51faf7928544118a717a1bca8a48f3.pt",
+      "seed": 1947,
+      "sha256": "c74cc188c22696ea2d5b7017ea794d614e330c34de172187e48e2e766fbaa697"
+    },
+    {
+      "fold": "p5_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f2_2903_e16fe4a75975401f884f80272c1ded4d.pt",
+      "seed": 2903,
+      "sha256": "4f7c395b851a5cad1992bc3dad00cf5e23eda0cfddecd04a741b3e8253c85232"
+    },
+    {
+      "fold": "p5_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f3_1930_c7e62c5e461b456f81667700d1ecf699.pt",
+      "seed": 1930,
+      "sha256": "7c7f66e14742499a0b6adf9e3e9bdfd68b7e8e82ecbb6bd36ca23ab73f2f3519"
+    },
+    {
+      "fold": "p5_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f3_1947_86c468a0434a4cdfae2afab6003384ff.pt",
+      "seed": 1947,
+      "sha256": "7095a872e1be9d9898e1353813f47d9740b683e69f9756774109c2d8201629a8"
+    },
+    {
+      "fold": "p5_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f3_2903_52a3f96fc6964afdb305fd5f22f83c28.pt",
+      "seed": 2903,
+      "sha256": "a6efb3234f218682dcbbca676987fac958ee5f954e89a5adfafb5563cef6202f"
+    },
+    {
+      "fold": "p5_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f4_1930_93ab2e35b50d4426842a2aad3a64cc04.pt",
+      "seed": 1930,
+      "sha256": "cbaad1db4ac5851ff3b4a49d19d01da9a8687cc21194bc1c3603ebdec4e8af4b"
+    },
+    {
+      "fold": "p5_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f4_1947_be83066f69404a81a62313ae8a551558.pt",
+      "seed": 1947,
+      "sha256": "3a19348fc0138a3aec573f15c4ed594b0d068c66780853ddff54967563f178d8"
+    },
+    {
+      "fold": "p5_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/models/dynamic_outer_p5_f4_2903_2c3ca789a0bb4e43805c39549bf1e184.pt",
+      "seed": 2903,
+      "sha256": "30fc479883197b3b7756057bb4561c3413db05e6baa0855d96a4b37f4b72e2e1"
+    }
+  ],
+  "protocol_hash": "6191dcf612ff463545a9fc3fbe9ada113a1fb3610eb6414dcac95c8e7a888927",
+  "scope": "cross-validated development candidate; not one deployable final model; independent external validation pending",
+  "utility_records": [
+    {
+      "fold": "p1_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p1_f1.json",
+      "sha256": "ee6c8192a829f29aaeb280b625bcc10148326efce1154b3c5e0dd2e2a305779b"
+    },
+    {
+      "fold": "p1_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p1_f2.json",
+      "sha256": "5732218270693fbfdd46e9597ae575d835785d9e96f85a8dc0852281a5e83480"
+    },
+    {
+      "fold": "p1_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p1_f3.json",
+      "sha256": "72a67ebcb5a9c07861df82e839b16e8a9e0d55238a13948d5b62655dfa4d3242"
+    },
+    {
+      "fold": "p1_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p1_f4.json",
+      "sha256": "eb4bdfba0924e799a1e9ba1988901bf29498ebd1290cb1862ba8434534f6ad48"
+    },
+    {
+      "fold": "p2_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p2_f1.json",
+      "sha256": "36ef8dfa87c813be513d4a9faf6f811f7d74f439be350f5dba352384f98ec012"
+    },
+    {
+      "fold": "p2_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p2_f2.json",
+      "sha256": "07db948826f5522fbdd9530a26f6ff26ef5263d998a25632519c1410ac8419c3"
+    },
+    {
+      "fold": "p2_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p2_f3.json",
+      "sha256": "8526e39c20876b766567edb8dd46c09d99691ef02c2ef4bd9f2fc7bff302d694"
+    },
+    {
+      "fold": "p2_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p2_f4.json",
+      "sha256": "4acdc3b752c753f3e62ea789de352dd0dfc4d62035ef81727b1a509fa8531dda"
+    },
+    {
+      "fold": "p3_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p3_f1.json",
+      "sha256": "62108140718eecb2b247c624f90f02ac81d8c0a8ec9583a0be07070f60a0f299"
+    },
+    {
+      "fold": "p3_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p3_f2.json",
+      "sha256": "e66c75c28c7f4eee773e93b1d1d1ccb60ebd6e62a7bf0e215118c9e6ceaae271"
+    },
+    {
+      "fold": "p3_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p3_f3.json",
+      "sha256": "05806b1b92c16823af163ce9ef262efbcf76e3aa4843e0ecf8d637ac5b66e941"
+    },
+    {
+      "fold": "p3_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p3_f4.json",
+      "sha256": "278e5684a013a72a1007cf02cb8df8344cbdcf8ff2437a4974b2931905b796b5"
+    },
+    {
+      "fold": "p4_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p4_f1.json",
+      "sha256": "223ad4f5359c015b904c71a9ff6295dae27cd36e8d4fbd05ccc81dd64980c775"
+    },
+    {
+      "fold": "p4_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p4_f2.json",
+      "sha256": "ab3df628f5cd33148d6bca7fff94362e636fbcd01815083fb8e8d71276ebd2da"
+    },
+    {
+      "fold": "p4_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p4_f3.json",
+      "sha256": "194e928987fdc17185ec883b4ca44b600d93da4d98b44ce66842921ec3d63c52"
+    },
+    {
+      "fold": "p4_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p4_f4.json",
+      "sha256": "52aa5bd378264d0faac239c4c169f8d8feace63e50d6e82c0634bb477bcedb68"
+    },
+    {
+      "fold": "p5_f1",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p5_f1.json",
+      "sha256": "8b102bf7f74fe811a27e263318359479014dd2a5e6b7d93d45942fd04c1c2ebf"
+    },
+    {
+      "fold": "p5_f2",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p5_f2.json",
+      "sha256": "7f59fb2516b534fe2b5139a1be9a003618ae744539d23940249b9ed8a76ab5eb"
+    },
+    {
+      "fold": "p5_f3",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p5_f3.json",
+      "sha256": "eed39962db6ef8079597afb9003844569a6f66ec2ee36f40c09987a010c298d7"
+    },
+    {
+      "fold": "p5_f4",
+      "path": "/content/drive/MyDrive/QRS_fMRI_Colab_Results/v23_7_2_matched_retraining/utility_records/dynamic_p5_f4.json",
+      "sha256": "ac0728ad6df98349f3b3cd580dd7410ce17df32f85abdf5674f5d10686d3fa64"
+    }
+  ]
+}
